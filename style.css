@@ -1,0 +1,68 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+}
+
+
+.azizjon1 {
+    padding: 40px;
+}
+
+.azizjon2 h2 {
+    margin-bottom: 30px;
+}
+
+.azizjon3 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.azizjon4 {
+    width: 50%;
+}
+
+.azizjon4 h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.azizjon4 p {
+    color: gray;
+}
+
+.azizjon5 img {
+    width: 300px;
+}
+
+
+.azizjon6 {
+    display: flex;
+    gap: 40px;
+    padding: 40px;
+    background: white;
+    align-items: center;
+}
+
+.azizjon7 img {
+    width: 300px;
+}
+
+.azizjon8 {
+    width: 50%;
+}
+
+.azizjon9 {
+    color: orange;
+    font-size: 50px;
+}
+
+.azizjon8 h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.azizjon10 b {
+    color: black;
+}
